@@ -1,0 +1,48 @@
+[
+  {
+    "id": "evt-9001",
+    "type": "storage.object.created",
+    "metadata": {
+      "actor": {
+        "id": "svc-lakehouse-ingest"
+      }
+    },
+    "resources": [
+      {
+        "arn": "arn:aws:s3:::uk-lakehouse-bronze/events/dt=2026-12-11/part-000.parquet",
+        "tags": {
+          "cost_center": "FIN-DATA-01"
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt-9002",
+    "type": "compute.cluster.resized",
+    "metadata": null,
+    "resources": [
+      {
+        "arn": "arn:aws:emr:eu-west-2:123456789012:cluster/j-3A8K9L2M",
+        "tags": null
+      }
+    ]
+  },
+  {
+    "id": "evt-9003",
+    "type": "iam.role.assumed",
+    "metadata": {
+      "actor": null
+    },
+    "resources": []
+  },
+  {
+    "id": "evt-9004",
+    "type": "billing.export.completed",
+    "resources": [
+      {
+        "arn": "arn:aws:s3:::uk-finops-billing/cur/2026-12.csv.gz",
+        "tags": {}
+      }
+    ]
+  }
+]
